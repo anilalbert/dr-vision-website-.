@@ -1,0 +1,6 @@
+{
+  "name": "DR Vision Smart Solutions Brochure",
+  "description": "A professional digital brochure for DR Vision Smart Solutions, showcasing security and IT solutions in Oman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
